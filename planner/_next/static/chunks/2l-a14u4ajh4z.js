@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,58608,e=>{"use strict";e.s(["default",0,["bruma-l10n:de",{filterClear:"Zurücksetzen",filterValue:"{label}: {value}",sheetExpand:"Blatt vergrößern",sheetCollapse:"Blatt verkleinern"}]])}]);
