@@ -1,15 +1,15 @@
 2:"$Sreact.fragment"
-3:"/vacation-planner/planner/_next/static/chunks/0yc5wu91bhqoq.js"
-4:"/vacation-planner/planner/_next/static/chunks/16vkfn4_25-1s.js"
-5:"/vacation-planner/planner/_next/static/chunks/1661dh4m7-fl4.js"
-6:"/vacation-planner/planner/_next/static/chunks/2i4fdhdxahsyx.js"
-7:"/vacation-planner/planner/_next/static/chunks/0hobrb6ckibm9.js"
+3:"/vacation-planner/planner/_next/static/chunks/0be3su7j9q6gg.js"
+4:"/vacation-planner/planner/_next/static/chunks/2m79as1ds2bj0.js"
+5:"/vacation-planner/planner/_next/static/chunks/1ktsxjnj10vfy.js"
+6:"/vacation-planner/planner/_next/static/chunks/2f8jbcpcncm1h.js"
+7:"/vacation-planner/planner/_next/static/chunks/3tgrl3tya2ufg.js"
 8:I[39756,["$3","$4","$5","$6","$7"],"default"]
 9:I[37457,["$3","$4","$5","$6","$7"],"default"]
 e:"$Sreact.suspense"
-f:"/vacation-planner/planner/_next/static/chunks/1_h8mra311kdy.js"
-10:"/vacation-planner/planner/_next/static/chunks/2tge9uclmsx-s.js"
-11:"/vacation-planner/planner/_next/static/chunks/25sckljmg23db.js"
+f:"/vacation-planner/planner/_next/static/chunks/2qwwu696ujd8o.js"
+10:"/vacation-planner/planner/_next/static/chunks/1xzly1f31nesi.js"
+11:"/vacation-planner/planner/_next/static/chunks/1jzhjbq4hhgpd.js"
 12:I[64378,["$3","$4","$5","$6","$7","$f","$10","$11"],"ShareTargetView",1]
 13:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
 16:"ViewportBoundary"
@@ -17,16 +17,15 @@ f:"/vacation-planner/planner/_next/static/chunks/1_h8mra311kdy.js"
 18:"MetadataBoundary"
 19:I[97367,["$3","$4","$5","$6","$7"],"$18"]
 1a:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
-:HL["/vacation-planner/planner/_next/static/chunks/3-utn6-mvtc-g.css","style"]
-:HL["/vacation-planner/planner/_next/static/chunks/0n5uo8zbg4157.css","style"]
+:HL["/vacation-planner/planner/_next/static/chunks/1q_87gm8cahw9.css","style"]
 :HL["/vacation-planner/planner/_next/static/chunks/1u4zl8syv8qcc.css","style"]
-:HL["/vacation-planner/planner/_next/static/chunks/413i6zp85he-1.css","style"]
+:HL["/vacation-planner/planner/_next/static/chunks/24660ali3pnz4.css","style"]
 b:X
 b:C
 c:X
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$e",null,{"fallback":null,"children":["$","$L12",null,{}]}],[["$","link","0",{"rel":"stylesheet","href":"/vacation-planner/planner/_next/static/chunks/3-utn6-mvtc-g.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/vacation-planner/planner/_next/static/chunks/0n5uo8zbg4157.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/vacation-planner/planner/_next/static/chunks/1u4zl8syv8qcc.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/vacation-planner/planner/_next/static/chunks/413i6zp85he-1.css","precedence":"next"}],["$","script","script-0",{"src":"/vacation-planner/planner/_next/static/chunks/1_h8mra311kdy.js","async":true}],["$","script","script-1",{"src":"/vacation-planner/planner/_next/static/chunks/2tge9uclmsx-s.js","async":true}],["$","script","script-2",{"src":"/vacation-planner/planner/_next/static/chunks/25sckljmg23db.js","async":true}]],["$","$L13",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$c"}}]]
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$e",null,{"fallback":null,"children":["$","$L12",null,{}]}],[["$","link","0",{"rel":"stylesheet","href":"/vacation-planner/planner/_next/static/chunks/1q_87gm8cahw9.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/vacation-planner/planner/_next/static/chunks/1u4zl8syv8qcc.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/vacation-planner/planner/_next/static/chunks/24660ali3pnz4.css","precedence":"next"}],["$","script","script-0",{"src":"/vacation-planner/planner/_next/static/chunks/2qwwu696ujd8o.js","async":true}],["$","script","script-1",{"src":"/vacation-planner/planner/_next/static/chunks/1xzly1f31nesi.js","async":true}],["$","script","script-2",{"src":"/vacation-planner/planner/_next/static/chunks/1jzhjbq4hhgpd.js","async":true}]],["$","$L13",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$c"}}]]
 1:[["children",{"s":"share-target","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f0f3f8","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0e1322","media":"(prefers-color-scheme: dark)"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bruma · Bruma"}],["$","meta","1",{"name":"description","content":"Planuj podróże dzień po dniu: miejsca, trasy, rezerwacje, budżet i listy. Działa offline, bez konta."}],["$","meta","2",{"name":"application-name","content":"Bruma"}],["$","link","3",{"rel":"manifest","href":"/vacation-planner/planner/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Bruma"}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","9",{"rel":"icon","href":"/vacation-planner/planner/favicon.ico?favicon.3hu9x0l1h6px8.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","10",{"rel":"icon","href":"/vacation-planner/planner/icon.svg?icon.0vi7k2ndz45f6.svg","sizes":"any","type":"image/svg+xml"}],["$","link","11",{"rel":"apple-touch-icon","href":"/vacation-planner/planner/apple-icon.png?apple-icon.42w5hz13l8o6a.png","sizes":"180x180","type":"image/png"}],["$","$L1a","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$c"}},"a":"$@1c","u":"$@1d","b":"b50MeXrZrvWz_aQ7uceZc"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f0f3f8","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0e1322","media":"(prefers-color-scheme: dark)"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bruma · Bruma"}],["$","meta","1",{"name":"description","content":"Planuj podróże dzień po dniu: miejsca, trasy, rezerwacje, budżet i listy. Działa offline, bez konta."}],["$","meta","2",{"name":"application-name","content":"Bruma"}],["$","link","3",{"rel":"manifest","href":"/vacation-planner/planner/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex"}],["$","meta","5",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","8",{"name":"apple-mobile-web-app-title","content":"Bruma"}],["$","meta","9",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","10",{"rel":"icon","href":"/vacation-planner/planner/favicon.ico?favicon.3hu9x0l1h6px8.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","11",{"rel":"icon","href":"/vacation-planner/planner/icon.svg?icon.0vi7k2ndz45f6.svg","sizes":"any","type":"image/svg+xml"}],["$","link","12",{"rel":"apple-touch-icon","href":"/vacation-planner/planner/apple-icon.png?apple-icon.42w5hz13l8o6a.png","sizes":"180x180","type":"image/png"}],["$","$L1a","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$c"}},"a":"$@1c","u":"$@1d","b":"wlYEbuS0zrqjNRdk8rwVM"}
 14:null
 1d:true
 c:300
